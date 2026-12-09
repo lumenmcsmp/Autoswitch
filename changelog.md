@@ -1,3 +1,6 @@
+# 17.1.0-alpha.2 (LumenMC fork)
+- Add Argentine Spanish (es_ar).
+
 # 17.1.0
 - Add config option to respect a weapons attack range, such as automatically ignoring spears when within 2 blocks of 
 the target entity, as they would deal no damage.

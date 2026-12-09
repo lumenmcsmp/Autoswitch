@@ -1,0 +1,23 @@
+{
+  "key.autoswitch.toggle": "Activar o desactivar AutoSwitch",
+  "msg.autoswitch.toggle_false": "AutoSwitch: desactivado",
+  "msg.autoswitch.toggle_true": "AutoSwitch: activado",
+  "key.category.autoswitch.autoswitch": "AutoSwitch",
+  "autoswitch.config.title": "Configuración de AutoSwitch",
+  "autoswitch.config.disable-on-startup": "Desactivado al iniciar",
+  "autoswitch.config.disable-when-crouched": "Desactivar al agacharse",
+  "autoswitch.config.switch-in-creative": "Cambiar en modo creativo",
+  "autoswitch.config.switch-in-mp": "Cambiar en multijugador",
+  "autoswitch.config.prefer-minimum-viable-tool": "Preferir la herramienta mínima que sirva",
+  "autoswitch.config.skip-depleted-items": "Saltear ítems agotados",
+  "autoswitch.config.preserve-damaged-tools": "Cuidar herramientas dañadas",
+  "autoswitch.config.backpack-tools": "Usar los slots de herramientas de Traveler's Backpack",
+  "autoswitch.config.backpack-tools.tooltip": "Pasa a tu mano la mejor herramienta de la mochila puesta, y la devuelve al volver.",
+  "autoswitch.config.toggle-message": "Mensaje al alternar",
+  "autoswitch.config.toggle-message.default": "Mensaje al alternar: barra",
+  "autoswitch.config.toggle-message.chat": "Mensaje al alternar: chat",
+  "autoswitch.config.toggle-message.off": "Mensaje al alternar: apagado",
+  "autoswitch.config.switchback-delay": "Demora para volver (ticks)",
+  "autoswitch.config.prevent-block-switch-after-entity-attack": "Demora de cambio tras atacar (ticks)",
+  "autoswitch.config.save": "Guardar"
+}
